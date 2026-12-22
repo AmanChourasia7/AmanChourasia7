@@ -9,7 +9,7 @@ When an approach fails, I treat it as part of the process, refining the idea and
 This page documents the projects, ideas, and explorations I am currently developing as I continue to deepen my understanding and incrementally work toward clearer and more useful solutions.
 
 With warm regards,  
-**Aman Chourasia** 
+**Aman Chourasia**   
 Indian Institute of Technology Patna (IIT Patna)
 
 
